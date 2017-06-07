@@ -1,4 +1,6 @@
 ## 乾坤一网规划与实施
+👨 项目负责人请加入组织： https://github.com/orgs/tatfook/teams/keepwork
+
 建立符合KeepWork自身特点的，高效的多团队管理机制。
 目标是：`形成多层级一手资料`的完整开发网络，尽量去掉2手，3手资料。
 
